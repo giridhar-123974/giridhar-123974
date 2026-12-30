@@ -47,3 +47,10 @@ Python · JavaScript · TypeScript · SQL · Java · React · Next.js · Tailwin
 - LinkedIn: https://www.linkedin.com/in/bukke-giridhar-naik-9a0b59454
 - Email: bukkegiridharnaik@gmail.com
 - Location: Phagwara, Punjab, India — open to relocate to Hyderabad, Bengaluru, Chennai, Pune, Gurgaon, Noida, and to remote/hybrid roles across India
+
+
+## Growtellect — AI Revenue Systems
+Founder, Growtellect. We build AI revenue systems for businesses.
+- Website: https://growtellect-ai.netlify.app
+- Instagram: [@growt_ellect](https://www.instagram.com/growt_ellect)
+- Email: growtellectaigrowth@gmail.com
